@@ -1,2 +1,2 @@
 # Academic-dishonesty
-![Description of the photo](images/photo.jpg)
+![Description of the photo](![Uploading Nates academic dishonesty.jpeg…]()/photo.jpg)
